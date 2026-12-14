@@ -49,7 +49,7 @@ chain        Solana · Ethereum · smart contracts · USDC settlement
 
 ### Track record
 
-| | |
+| Role | Work |
 | --- | --- |
 | **Alion** · Founder | The machine-readable map of the world's economy, served to AI agents |
 | **AVO Group** · CTO | LLM, retrieval and evaluation layers across logistics and fintech products |
